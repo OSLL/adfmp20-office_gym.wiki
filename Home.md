@@ -1,1 +1,4 @@
-Welcome to the adfmp20-office_gym wiki!
+# Office gym
+
+## Макет экранов
+[[images/screen-flow.png]]
